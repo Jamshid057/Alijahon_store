@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Bosh sahifa{% endblock %}
+
+{% block content %}
+<section class="hero-banner">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <p class="hero-line hero-line-1">ARZON NARXLARDA</p>
+      <p class="hero-line hero-line-2">HAR KUNI</p>
+      <p class="hero-line hero-line-3">ONLAYN BUYURTMA BERISH</p>
+    </div>
+  </div>
+</section>
+<div class="container">
+  {% if banners %}
+  <section class="banner-slider">
+    {% for banner in banners %}
+      {% if banner.link %}<a href="{{ banner.link }}">{% endif %}
+        <img src="{{ banner.image.url }}" alt="{{ banner.title }}">
+      {% if banner.link %}</a>{% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if categories %}
+  <section class="home-section">
+    <h2 class="section-title">Kategoriyalar</h2>
+    <div class="category-grid">
+      {% for cat in categories %}
+      <div class="category-card">
+        <a href="{% url 'shop_category' cat.id %}">
+          {% if cat.image %}
+          <div class="category-card-image"><img src="{{ cat.image.url }}" alt="{{ cat.title }}"></div>
+          {% else %}
+          <div class="category-card-image" style="background:#e5e7eb;display:flex;align-items:center;justify-content:center;font-size:2rem;">📁</div>
+          {% endif %}
+          <p class="category-card-title">{{ cat.title }}</p>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="home-section">
+    <div class="section-header">
+      <h2 class="section-title">Eng ko'p sotiladigan</h2>
+      <a href="{% url 'shop' %}" class="btn btn-outline">Barchasini ko'rish</a>
+    </div>
+    <div class="product-grid">
+      {% for product in best_selling %}
+      <article class="product-card">
+        <a href="{% url 'product_detail' product.pk %}">
+          <div class="product-card-image">
+            {% with img=product.get_main_image %}
+              {% if img %}<img src="{{ img.image.url }}" alt="{{ product.name }}">{% else %}<span style="display:flex;height:100%;align-items:center;justify-content:center;color:#9ca3af;">Rasm yo'q</span>{% endif %}
+            {% endwith %}
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-title">{{ product.name }}</h3>
+            <p class="product-card-price">{{ product.price|floatformat:0 }} so'm</p>
+          </div>
+        </a>
+      </article>
+      {% empty %}
+      <p>Hali mahsulot yo'q.</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div class="section-header">
+      <h2 class="section-title">Yangi mahsulotlar</h2>
+      <a href="{% url 'shop' %}?sort=new" class="btn btn-outline">Barchasini ko'rish</a>
+    </div>
+    <div class="product-grid">
+      {% for product in new_products %}
+      <article class="product-card">
+        <a href="{% url 'product_detail' product.pk %}">
+          <div class="product-card-image">
+            {% with img=product.get_main_image %}
+              {% if img %}<img src="{{ img.image.url }}" alt="{{ product.name }}">{% else %}<span style="display:flex;height:100%;align-items:center;justify-content:center;color:#9ca3af;">Rasm yo'q</span>{% endif %}
+            {% endwith %}
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-title">{{ product.name }}</h3>
+            <p class="product-card-price">{{ product.price|floatformat:0 }} so'm</p>
+          </div>
+        </a>
+      </article>
+      {% empty %}
+      <p>Hali yangi mahsulot yo'q.</p>
+      {% endfor %}
+    </div>
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "accounts/cabinet_base.html" %}
+{% block title %}{{ section_title }}{% endblock %}
+{% block cabinet_content %}
+<h1 class="cabinet-page-title">{{ section_title }}</h1>
+<div class="cabinet-section-placeholder">
+  <p>{{ section_description }}</p>
+  {% if section_action_url and section_action_text %}
+  <a href="{{ section_action_url }}" class="btn btn-primary" style="margin-top:12px;">{{ section_action_text }}</a>
+  {% endif %}
+</div>
+{% endblock %}

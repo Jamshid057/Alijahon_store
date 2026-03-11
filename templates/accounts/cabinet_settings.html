@@ -1,0 +1,80 @@
+{% extends "accounts/cabinet_base.html" %}
+{% load static %}
+
+{% block title %}Sozlamalar{% endblock %}
+
+{% block cabinet_content %}
+<h1 class="cabinet-page-title">Sozlamalar</h1>
+<p class="cabinet-settings-subtitle">Profil ma'lumotlaringizni tahrirlang</p>
+
+<form method="post" class="cabinet-settings-form">
+  {% csrf_token %}
+  {% if form.non_field_errors %}
+  <ul class="form-errors">
+    {% for err in form.non_field_errors %}<li>{{ err }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <div class="form-group">
+    <label for="id_first_name">{{ form.first_name.label }}</label>
+    {{ form.first_name }}
+    {% if form.first_name.errors %}<p class="form-error">{{ form.first_name.errors.0 }}</p>{% endif %}
+  </div>
+  <div class="form-group">
+    <label for="id_last_name">{{ form.last_name.label }}</label>
+    {{ form.last_name }}
+    {% if form.last_name.errors %}<p class="form-error">{{ form.last_name.errors.0 }}</p>{% endif %}
+  </div>
+  <div class="form-group">
+    <label for="id_region">{{ form.region.label }}</label>
+    {{ form.region }}
+    {% if form.region.errors %}<p class="form-error">{{ form.region.errors.0 }}</p>{% endif %}
+  </div>
+  <div class="form-group">
+    <label for="id_city">{{ form.city.label }}</label>
+    {{ form.city }}
+    {% if form.city.errors %}<p class="form-error">{{ form.city.errors.0 }}</p>{% endif %}
+  </div>
+  <div class="form-group">
+    <label for="id_telegram_id">{{ form.telegram_id.label }}</label>
+    {{ form.telegram_id }}
+    {% if form.telegram_id.errors %}<p class="form-error">{{ form.telegram_id.errors.0 }}</p>{% endif %}
+  </div>
+  <div class="form-group">
+    <label for="id_bio">{{ form.bio.label }}</label>
+    {{ form.bio }}
+    {% if form.bio.errors %}<p class="form-error">{{ form.bio.errors.0 }}</p>{% endif %}
+  </div>
+  <button type="submit" class="btn btn-settings-save">Saqlash</button>
+</form>
+
+<script>
+(function() {
+  var cities = {{ cities_json|safe }};
+  var regionSelect = document.getElementById('id_region');
+  var citySelect = document.getElementById('id_city');
+  if (!regionSelect || !citySelect) return;
+
+  function updateCities() {
+    var regionId = regionSelect.value ? parseInt(regionSelect.value, 10) : null;
+    var options = citySelect.querySelectorAll('option');
+    for (var i = options.length - 1; i >= 0; i--) options[i].remove();
+
+    var empty = document.createElement('option');
+    empty.value = '';
+    empty.textContent = '---------';
+    citySelect.appendChild(empty);
+
+    if (regionId) {
+      cities.filter(function(c) { return c.region_id === regionId; }).forEach(function(c) {
+        var opt = document.createElement('option');
+        opt.value = c.id;
+        opt.textContent = c.name;
+        citySelect.appendChild(opt);
+      });
+    }
+  }
+
+  regionSelect.addEventListener('change', updateCities);
+})();
+</script>
+{% endblock %}

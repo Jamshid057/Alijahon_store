@@ -1,0 +1,11 @@
+[project]
+name = "alijahon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.0.2",
+    "pillow>=12.1.1",
+    "psycopg2-binary>=2.9.11",
+]

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Do'kon{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h1 class="section-title">Do'kon</h1>
+  <div class="shop-layout">
+    <aside class="shop-sidebar">
+      <h3>Kategoriyalar</h3>
+      <ul>
+        <li><a href="{% url 'shop' %}" class="{% if not current_category_id %}active{% endif %}">Barchasi</a></li>
+        {% for cat in categories %}
+        <li><a href="{% url 'shop_category' cat.id %}" class="{% if current_category_id == cat.id %}active{% endif %}">{{ cat.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </aside>
+    <div>
+      <div class="product-grid">
+        {% for product in page_obj %}
+        <article class="product-card">
+          <a href="{% url 'product_detail' product.pk %}">
+            <div class="product-card-image">
+              {% with img=product.get_main_image %}
+                {% if img %}<img src="{{ img.image.url }}" alt="{{ product.name }}">{% else %}<span style="display:flex;height:100%;align-items:center;justify-content:center;color:#9ca3af;">Rasm yo'q</span>{% endif %}
+              {% endwith %}
+            </div>
+            <div class="product-card-body">
+              <h3 class="product-card-title">{{ product.name }}</h3>
+              <p class="product-card-price">{{ product.price|floatformat:0 }} so'm</p>
+            </div>
+          </a>
+        </article>
+        {% empty %}
+        <p>Bu kategoriyada mahsulot yo'q.</p>
+        {% endfor %}
+      </div>
+      {% if page_obj.has_other_pages %}
+      <nav class="pagination">
+        {% if page_obj.has_previous %}
+          <a href="?page={{ page_obj.previous_page_number }}">← Oldingi</a>
+        {% endif %}
+        {% for num in page_obj.paginator.page_range %}
+          {% if page_obj.number == num %}
+            <span class="current">{{ num }}</span>
+          {% else %}
+            <a href="?page={{ num }}">{{ num }}</a>
+          {% endif %}
+        {% endfor %}
+        {% if page_obj.has_next %}
+          <a href="?page={{ page_obj.next_page_number }}">Keyingi →</a>
+        {% endif %}
+      </nav>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

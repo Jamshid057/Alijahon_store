@@ -1,0 +1,111 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Alijahon{% endblock %} — Internet do'kon, O'zbekiston bo'ylab bepul yetkazib berish</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="{% url 'home' %}" class="logo">
+        <span class="logo-a">A</span><span class="logo-rest">LIJAHON</span>
+      </a>
+      <nav class="header-nav">
+        <a href="{% url 'home' %}" class="nav-item">
+          <span class="nav-icon">{% include "icons/home.svg" %}</span>
+          <span>Bosh sahifa</span>
+        </a>
+        <div class="categories-dropdown">
+          <a href="{% url 'shop' %}" class="nav-item categories-trigger">
+            <span class="nav-icon">{% include "icons/menu.svg" %}</span>
+            <span>Kategoriyalar</span>
+          </a>
+          <div class="categories-dropdown-menu">
+            <div class="categories-dropdown-inner">
+              {% for cat in header_categories %}
+                <a href="{% url 'shop_category' cat.id %}" class="category-dropdown-link">{{ cat.title }}</a>
+              {% empty %}
+                <p class="categories-empty">Kategoriyalar yo‘q</p>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+        <a href="{% url 'shop' %}" class="nav-item">
+          <span class="nav-icon">{% include "icons/cart.svg" %}</span>
+          <span>Do'kon</span>
+        </a>
+      </nav>
+      <form class="header-search" action="{% url 'shop' %}" method="get" role="search">
+        <input type="search" name="q" value="{{ search_query }}" placeholder="Mahsulot qidirish..." class="search-input" aria-label="Mahsulot qidirish">
+        <button type="submit" class="search-btn" aria-label="Qidirish">
+          <span class="search-icon">{% include "icons/search.svg" %}</span>
+        </button>
+      </form>
+      <div class="header-actions">
+        {% if user.is_authenticated %}
+          <div class="user-dropdown">
+            <button type="button" class="user-trigger user-btn-circle" aria-expanded="false" aria-haspopup="true" aria-label="Profil menyu" title="{{ user.full_name }}">
+              <span class="nav-icon">{% include "icons/user.svg" %}</span>
+            </button>
+            <div class="user-dropdown-menu" role="menu">
+              <a href="{% url 'accounts:cabinet' %}" class="dropdown-item" role="menuitem">
+                <span>Mening kabinetim</span>
+                <span class="dropdown-arrow">{% include "icons/chevron-right.svg" %}</span>
+              </a>
+              <a href="{% url 'accounts:logout' %}" class="dropdown-item" role="menuitem">
+                <span>Chiqish</span>
+                <span class="dropdown-arrow">{% include "icons/log-out.svg" %}</span>
+              </a>
+            </div>
+          </div>
+        {% else %}
+          <a href="{% url 'accounts:login' %}" class="user-btn-circle user-link" title="Kirish">
+            <span class="nav-icon">{% include "icons/user.svg" %}</span>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main>
+    {% if messages %}
+      <div class="container">
+        {% for message in messages %}
+          <p style="padding:12px;background:#dbeafe;border-radius:8px;margin:12px 0;">{{ message }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="copyright">Alijahon.uz © {% now "Y" %} Barcha huquqlar himoyalangan</span>
+      <nav class="footer-nav">
+        <a href="{% url 'home' %}">Bosh sahifa</a>
+        <a href="{% url 'shop' %}">Do'kon</a>
+        <a href="{% url 'accounts:contact' %}">Aloqa</a>
+      </nav>
+    </div>
+  </footer>
+  {% if user.is_authenticated %}
+  <script>
+    (function() {
+      var dropdown = document.querySelector('.user-dropdown');
+      var trigger = document.querySelector('.user-trigger');
+      if (!dropdown || !trigger) return;
+      trigger.addEventListener('click', function(e) {
+        e.stopPropagation();
+        dropdown.classList.toggle('is-open');
+      });
+      document.addEventListener('click', function() {
+        dropdown.classList.remove('is-open');
+      });
+    })();
+  </script>
+  {% endif %}
+</body>
+</html>

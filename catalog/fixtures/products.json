@@ -1,0 +1,711 @@
+[
+  { "model": "catalog.product", "pk": 1, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 1",
+    "price": "51000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 2, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 2",
+    "price": "52000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 3, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 3",
+    "price": "53000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 4, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 4",
+    "price": "54000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 5, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 5",
+    "price": "55000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 6, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 6",
+    "price": "56000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 7, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 7",
+    "price": "57000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 8, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 8",
+    "price": "58000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 9, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 9",
+    "price": "59000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 10, "fields": {
+    "category": 1,
+    "name": "Uy mahsuloti 10",
+    "price": "60000",
+    "quantity": 100,
+    "description": "Uy ro'zg'or uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 11, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 1",
+    "price": "61000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 12, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 2",
+    "price": "62000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 13, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 3",
+    "price": "63000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 14, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 4",
+    "price": "64000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 15, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 5",
+    "price": "65000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 16, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 6",
+    "price": "66000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 17, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 7",
+    "price": "67000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 18, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 8",
+    "price": "68000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 19, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 9",
+    "price": "69000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 20, "fields": {
+    "category": 2,
+    "name": "Bolalar mahsuloti 10",
+    "price": "70000",
+    "quantity": 100,
+    "description": "Bolalar uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 21, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 1",
+    "price": "71000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 22, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 2",
+    "price": "72000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 23, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 3",
+    "price": "73000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 24, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 4",
+    "price": "74000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 25, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 5",
+    "price": "75000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 26, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 6",
+    "price": "76000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 27, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 7",
+    "price": "77000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 28, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 8",
+    "price": "78000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 29, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 9",
+    "price": "79000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 30, "fields": {
+    "category": 3,
+    "name": "Sovg'a mahsuloti 10",
+    "price": "80000",
+    "quantity": 100,
+    "description": "Sovg'alar uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 31, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 1",
+    "price": "81000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 32, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 2",
+    "price": "82000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 33, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 3",
+    "price": "83000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 34, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 4",
+    "price": "84000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 35, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 5",
+    "price": "85000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 36, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 6",
+    "price": "86000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 37, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 7",
+    "price": "87000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 38, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 8",
+    "price": "88000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 39, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 9",
+    "price": "89000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 40, "fields": {
+    "category": 4,
+    "name": "Ayollar mahsuloti 10",
+    "price": "90000",
+    "quantity": 100,
+    "description": "Ayollar uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 41, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 1",
+    "price": "91000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 1"
+  }},
+  { "model": "catalog.product", "pk": 42, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 2",
+    "price": "92000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 2"
+  }},
+  { "model": "catalog.product", "pk": 43, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 3",
+    "price": "93000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 3"
+  }},
+  { "model": "catalog.product", "pk": 44, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 4",
+    "price": "94000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 4"
+  }},
+  { "model": "catalog.product", "pk": 45, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 5",
+    "price": "95000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 5"
+  }},
+  { "model": "catalog.product", "pk": 46, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 6",
+    "price": "96000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 6"
+  }},
+  { "model": "catalog.product", "pk": 47, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 7",
+    "price": "97000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 7"
+  }},
+  { "model": "catalog.product", "pk": 48, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 8",
+    "price": "98000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 8"
+  }},
+  { "model": "catalog.product", "pk": 49, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 9",
+    "price": "99000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 9"
+  }},
+  { "model": "catalog.product", "pk": 50, "fields": {
+    "category": 5,
+    "name": "Davolovchi mahsulot 10",
+    "price": "100000",
+    "quantity": 100,
+    "description": "Davolovchi mahsulotlar uchun 10"
+  }},
+
+  { "model": "catalog.product", "pk": 51, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 1",
+    "price": "101000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 52, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 2",
+    "price": "102000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 53, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 3",
+    "price": "103000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 54, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 4",
+    "price": "104000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 55, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 5",
+    "price": "105000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 56, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 6",
+    "price": "106000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 57, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 7",
+    "price": "107000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 58, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 8",
+    "price": "108000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 59, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 9",
+    "price": "109000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 60, "fields": {
+    "category": 6,
+    "name": "Erkaklar mahsuloti 10",
+    "price": "110000",
+    "quantity": 100,
+    "description": "Erkaklar uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 61, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 1",
+    "price": "111000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 1"
+  }},
+  { "model": "catalog.product", "pk": 62, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 2",
+    "price": "112000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 2"
+  }},
+  { "model": "catalog.product", "pk": 63, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 3",
+    "price": "113000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 3"
+  }},
+  { "model": "catalog.product", "pk": 64, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 4",
+    "price": "114000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 4"
+  }},
+  { "model": "catalog.product", "pk": 65, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 5",
+    "price": "115000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 5"
+  }},
+  { "model": "catalog.product", "pk": 66, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 6",
+    "price": "116000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 6"
+  }},
+  { "model": "catalog.product", "pk": 67, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 7",
+    "price": "117000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 7"
+  }},
+  { "model": "catalog.product", "pk": 68, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 8",
+    "price": "118000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 8"
+  }},
+  { "model": "catalog.product", "pk": 69, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 9",
+    "price": "119000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 9"
+  }},
+  { "model": "catalog.product", "pk": 70, "fields": {
+    "category": 7,
+    "name": "Fitnes trenajor 10",
+    "price": "120000",
+    "quantity": 100,
+    "description": "Fitnes trenajorlar 10"
+  }},
+
+  { "model": "catalog.product", "pk": 71, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 1",
+    "price": "121000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 1"
+  }},
+  { "model": "catalog.product", "pk": 72, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 2",
+    "price": "122000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 2"
+  }},
+  { "model": "catalog.product", "pk": 73, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 3",
+    "price": "123000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 3"
+  }},
+  { "model": "catalog.product", "pk": 74, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 4",
+    "price": "124000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 4"
+  }},
+  { "model": "catalog.product", "pk": 75, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 5",
+    "price": "125000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 5"
+  }},
+  { "model": "catalog.product", "pk": 76, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 6",
+    "price": "126000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 6"
+  }},
+  { "model": "catalog.product", "pk": 77, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 7",
+    "price": "127000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 7"
+  }},
+  { "model": "catalog.product", "pk": 78, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 8",
+    "price": "128000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 8"
+  }},
+  { "model": "catalog.product", "pk": 79, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 9",
+    "price": "129000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 9"
+  }},
+  { "model": "catalog.product", "pk": 80, "fields": {
+    "category": 8,
+    "name": "Moshina mahsuloti 10",
+    "price": "130000",
+    "quantity": 100,
+    "description": "Moshina uchun mahsulot 10"
+  }},
+
+  { "model": "catalog.product", "pk": 81, "fields": {
+    "category": 9,
+    "name": "Kitob 1",
+    "price": "131000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 1"
+  }},
+  { "model": "catalog.product", "pk": 82, "fields": {
+    "category": 9,
+    "name": "Kitob 2",
+    "price": "132000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 2"
+  }},
+  { "model": "catalog.product", "pk": 83, "fields": {
+    "category": 9,
+    "name": "Kitob 3",
+    "price": "133000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 3"
+  }},
+  { "model": "catalog.product", "pk": 84, "fields": {
+    "category": 9,
+    "name": "Kitob 4",
+    "price": "134000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 4"
+  }},
+  { "model": "catalog.product", "pk": 85, "fields": {
+    "category": 9,
+    "name": "Kitob 5",
+    "price": "135000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 5"
+  }},
+  { "model": "catalog.product", "pk": 86, "fields": {
+    "category": 9,
+    "name": "Kitob 6",
+    "price": "136000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 6"
+  }},
+  { "model": "catalog.product", "pk": 87, "fields": {
+    "category": 9,
+    "name": "Kitob 7",
+    "price": "137000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 7"
+  }},
+  { "model": "catalog.product", "pk": 88, "fields": {
+    "category": 9,
+    "name": "Kitob 8",
+    "price": "138000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 8"
+  }},
+  { "model": "catalog.product", "pk": 89, "fields": {
+    "category": 9,
+    "name": "Kitob 9",
+    "price": "139000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 9"
+  }},
+  { "model": "catalog.product", "pk": 90, "fields": {
+    "category": 9,
+    "name": "Kitob 10",
+    "price": "140000",
+    "quantity": 100,
+    "description": "Kitoblar kategoriyasi mahsuloti 10"
+  }},
+
+  { "model": "catalog.product", "pk": 91, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 1",
+    "price": "141000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 1"
+  }},
+  { "model": "catalog.product", "pk": 92, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 2",
+    "price": "142000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 2"
+  }},
+  { "model": "catalog.product", "pk": 93, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 3",
+    "price": "143000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 3"
+  }},
+  { "model": "catalog.product", "pk": 94, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 4",
+    "price": "144000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 4"
+  }},
+  { "model": "catalog.product", "pk": 95, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 5",
+    "price": "145000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 5"
+  }},
+  { "model": "catalog.product", "pk": 96, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 6",
+    "price": "146000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 6"
+  }},
+  { "model": "catalog.product", "pk": 97, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 7",
+    "price": "147000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 7"
+  }},
+  { "model": "catalog.product", "pk": 98, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 8",
+    "price": "148000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 8"
+  }},
+  { "model": "catalog.product", "pk": 99, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 9",
+    "price": "149000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 9"
+  }},
+  { "model": "catalog.product", "pk": 100, "fields": {
+    "category": 10,
+    "name": "Soat mahsuloti 10",
+    "price": "150000",
+    "quantity": 100,
+    "description": "Soatlar kategoriyasi mahsuloti 10"
+  }}
+]

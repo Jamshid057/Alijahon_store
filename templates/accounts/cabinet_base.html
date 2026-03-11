@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="cabinet-layout">
+  <aside class="cabinet-sidebar">
+    <div class="cabinet-profile-block">
+      <div class="cabinet-avatar">
+        <span class="nav-icon">{% include "icons/user.svg" %}</span>
+      </div>
+      <p class="cabinet-phone">{{ user.phone_number }}</p>
+    </div>
+    <nav class="cabinet-nav">
+      <a href="{% url 'accounts:cabinet' %}" class="cabinet-nav-item {% if cabinet_active == 'cabinet' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/user.svg" %}</span>
+        <span>Mening kabinetim</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_market' %}" class="cabinet-nav-item {% if cabinet_active == 'market' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/cart.svg" %}</span>
+        <span>Market</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_orders' %}" class="cabinet-nav-item {% if cabinet_active == 'orders' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/file-text.svg" %}</span>
+        <span>So'rovnomalar</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_links' %}" class="cabinet-nav-item {% if cabinet_active == 'links' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/link.svg" %}</span>
+        <span>Havolalar</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_statistics' %}" class="cabinet-nav-item {% if cabinet_active == 'statistics' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/bar-chart.svg" %}</span>
+        <span>Statistika</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_contest' %}" class="cabinet-nav-item {% if cabinet_active == 'contest' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/trophy.svg" %}</span>
+        <span>Konkurs</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_payment' %}" class="cabinet-nav-item {% if cabinet_active == 'payment' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/dollar-sign.svg" %}</span>
+        <span>To'lov</span>
+      </a>
+      <a href="{% url 'accounts:cabinet_settings' %}" class="cabinet-nav-item {% if cabinet_active == 'settings' %}active{% endif %}">
+        <span class="cabinet-nav-icon">{% include "icons/settings.svg" %}</span>
+        <span>Sozlamalar</span>
+      </a>
+    </nav>
+  </aside>
+  <main class="cabinet-main">
+    {% block cabinet_content %}{% endblock %}
+  </main>
+</div>
+{% endblock %}

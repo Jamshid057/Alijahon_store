@@ -1,0 +1,82 @@
+{% extends "accounts/cabinet_base.html" %}
+{% load static %}
+
+{% block title %}Mening kabinetim{% endblock %}
+
+{% block cabinet_content %}
+<h1 class="cabinet-page-title">Mening kabinetim</h1>
+
+<div class="cabinet-balance-row">
+  <div class="cabinet-balance-card cabinet-balance-purple">
+    <span class="cabinet-balance-label">Asosiy Balans</span>
+    <span class="cabinet-balance-value">0 so'm</span>
+  </div>
+  <div class="cabinet-balance-card cabinet-balance-orange">
+    <span class="cabinet-balance-label">Yo'ldagi Pul</span>
+    <span class="cabinet-balance-value">0 so'm</span>
+  </div>
+  <div class="cabinet-balance-card cabinet-balance-green">
+    <span class="cabinet-balance-label">Tangalar</span>
+    <span class="cabinet-balance-value">0</span>
+  </div>
+</div>
+
+<div class="cabinet-api-section">
+  <label class="cabinet-api-label">API Key</label>
+  <div class="cabinet-api-row">
+    <input type="password" value="••••••••••••" readonly class="cabinet-api-input" id="cabinet-api-input">
+    <button type="button" class="cabinet-api-eye" aria-label="Ko'rsatish" onclick="document.getElementById('cabinet-api-input').type = document.getElementById('cabinet-api-input').type === 'password' ? 'text' : 'password'">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+    </button>
+    <button type="button" class="cabinet-api-copy">Nusxa olish</button>
+  </div>
+</div>
+
+<div class="cabinet-dashboard-grid">
+  <a href="{% url 'accounts:cabinet_market' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/cart.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Market</h3>
+    <p class="cabinet-dashboard-desc">Mahsulotlarni ko'rish</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_links' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/link.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Havolalar</h3>
+    <p class="cabinet-dashboard-desc">Oqimlarni boshqarish</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_orders' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/file-text.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">So'rovnomalar</h3>
+    <p class="cabinet-dashboard-desc">Buyurtmalarni ko'rish</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_statistics' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/bar-chart.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Statistika</h3>
+    <p class="cabinet-dashboard-desc">Hisobotlar va tahlil</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_payment' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/dollar-sign.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">To'lov</h3>
+    <p class="cabinet-dashboard-desc">Pul yechish</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_contest' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/trophy.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Konkurs</h3>
+    <p class="cabinet-dashboard-desc">Ishtirok etish</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_favorites' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/heart.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Saralanganlar</h3>
+    <p class="cabinet-dashboard-desc">Yoqtirgan mahsulotlar</p>
+  </a>
+  <a href="{% url 'accounts:cabinet_settings' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/settings.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Sozlamalar</h3>
+    <p class="cabinet-dashboard-desc">Profilni tahrirlash</p>
+  </a>
+  <a href="{% url 'accounts:logout' %}" class="cabinet-dashboard-card">
+    <span class="cabinet-dashboard-icon-wrap">{% include "icons/log-out.svg" %}</span>
+    <h3 class="cabinet-dashboard-title">Chiqish</h3>
+    <p class="cabinet-dashboard-desc">Tizimdan chiqish</p>
+  </a>
+</div>
+{% endblock %}
